@@ -19,7 +19,7 @@ jobs:
           coverage: none
 
       - name: Install composer dependencies
-        uses: ramsey/composer-install@v3
+        uses: ramsey/composer-install@v4
 
       - name: Run php-cs-fixer
         run: ./vendor/bin/pint
